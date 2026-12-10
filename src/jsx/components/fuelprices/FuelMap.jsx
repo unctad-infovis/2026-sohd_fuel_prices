@@ -107,10 +107,10 @@ export default function FuelMap({ foundCode, mode, rows, topology }) {
           states: { hover: { borderColor: '#fff', borderWidth: 1.8 }, inactive: { enabled: false } },
           type: 'map'
         },
-        createMaplineSeries('dash_borders', processTopoObject(topology, 'dashed-borders'), 'Dash'),
+        createMaplineSeries('solid_borders', processTopoObject(topology, 'plain-borders'), 'Solid'),
+        createMaplineSeries('dash_dot_borders', processTopoObject(topology, 'dash-dotted-borders'), 'DashDot'),
         createMaplineSeries('dot_borders', processTopoObject(topology, 'dotted-borders'), 'Dot'),
-        createMaplineSeries('dash_dot_borders', processTopoObject(topology, 'plain-borders'), 'DashDot'),
-        createMaplineSeries('solid_borders', processTopoObject(topology, 'plain-borders'), 'Solid')
+        createMaplineSeries('dash_borders', processTopoObject(topology, 'dashed-borders'), 'Dash')
       ],
       subtitle: { text: null },
       title: { text: null },
